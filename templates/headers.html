@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Заголовки запроса{% endblock %}
+
+{% block content %}
+<div class="card shadow-sm">
+    <div class="card-body p-4">
+        <h1 class="h3 mb-3">Заголовки запроса</h1>
+
+        <div class="table-responsive">
+            <table class="table table-bordered align-middle">
+                <thead>
+                    <tr>
+                        <th>Заголовок</th>
+                        <th>Значение</th>
+                    </tr>
+                </thead>
+                <tbody>
+                {% for key, value in headers %}
+                    <tr>
+                        <td>{{ key }}</td>
+                        <td class="text-break">{{ value }}</td>
+                    </tr>
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,15 @@
+body {
+    min-height: 100vh;
+}
+
+.navbar .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.navbar .nav-link:hover {
+    color: #ffffff;
+}
+
+code {
+    word-break: break-word;
+}

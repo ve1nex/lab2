@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+<div class="card shadow-sm">
+    <div class="card-body p-4">
+        <h1 class="h3 mb-3">Лабораторная работа на Flask</h1>
+        <p class="mb-3">В приложении реализованы страницы для отображения данных запроса и форма проверки номера телефона.</p>
+        <ul class="mb-0">
+            <li><strong>URL-параметры</strong> — отображение параметров строки запроса.</li>
+            <li><strong>Заголовки</strong> — отображение заголовков HTTP-запроса.</li>
+            <li><strong>Cookie</strong> — отображение cookie текущего запроса.</li>
+            <li><strong>Авторизация</strong> — форма, данные которой выводятся на страницу после отправки.</li>
+            <li><strong>Телефон</strong> — форма с проверкой и форматированием номера.</li>
+        </ul>
+    </div>
+</div>
+{% endblock %}
